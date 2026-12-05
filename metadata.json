@@ -1,0 +1,6 @@
+{
+  "name": "Ben Platt Plastering",
+  "description": "Specialist plastering, Venetian plaster, liquid metal finishes, and seamless surface design across North Yorkshire, UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
